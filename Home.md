@@ -78,7 +78,6 @@ MOCKER WEB está dirigido a:
 | **tailwindcss, autoprefixer, postcss** | Herramientas para el manejo de estilos y diseño responsivo. |
 | **@types/yaml** | Definiciones de tipos para trabajar con la librería YAML. |
 
----
 
 ## Estructura del Proyecto
 
@@ -164,7 +163,7 @@ En esta vista se listan todas las simulaciones derivadas de los esquemas cargado
 </div>
 
 
-#### Acciones Disponibles
+  **Acciones Disponibles**  
 
 <div align="center">
 
