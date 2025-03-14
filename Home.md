@@ -133,7 +133,7 @@ Esta sección detalla las instrucciones básicas para utilizar MOCKER WEB.
      <img src="https://drive.google.com/uc?export=view&id=1s-N-AEc3HSkrwoTOSjjob4AiQazbtXxU" alt="Carga del Esquema" style="max-width: 100%; display: block; margin: 1rem auto;">
    </div>
 
-4. **Acciones Disponibles**  
+  **Acciones Disponibles**  
 
    <div align="center">
 
@@ -145,7 +145,7 @@ Esta sección detalla las instrucciones básicas para utilizar MOCKER WEB.
 
    </div>
 
-   Tras iniciar la simulación, podrás navegar a las vistas de **Simulaciones** (Gestión y Monitoreo) para supervisar el proceso.
+4. Tras iniciar la simulación, podrás navegar a las vistas de **Simulaciones** (Gestión y Monitoreo) para supervisar el proceso.
 
 
 ### Vista de Simulaciones
@@ -176,9 +176,8 @@ En esta vista se listan todas las simulaciones derivadas de los esquemas cargado
 
 </div>
 
-Además, al hacer clic en el ID, nombre o estado (cualquier parte de la fila excepto las acciones) se accederá a la vista de logs detallados de la simulación.
+5. Además, al hacer clic en el ID, nombre o estado (cualquier parte de la fila excepto las acciones) se accederá a la vista de logs detallados de la simulación.
 
----
 
 ### Vista de Logs
 
